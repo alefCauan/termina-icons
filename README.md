@@ -46,5 +46,9 @@ This package **ships no game files**. The patcher modifies *your own* copy, afte
 - Game updates may overwrite the file; just run the patcher again.
 - Icons keep the original 32x32 size, so no configuration needs to change.
 
+## Ingame Result
+
+![Resultado ingame](game-preview.png)
+
 ## Licença / License
 MIT. Ícones, scripts e documentação: © 2026 Alef Cauan Sousa Rodrigues. Fear & Hunger é propriedade de seu desenvolvedor; este projeto não é afiliado a ele. / Fear & Hunger belongs to its developer; this project is not affiliated with them.
